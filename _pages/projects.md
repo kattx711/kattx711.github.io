@@ -9,7 +9,14 @@ display_categories: [project]
 horizontal: false
 ---
 ## Projects
-This is a new website so it is currently a work in progress and I have not yet added all my projects to this page -- check back for more project writeups soon!
+
+<div class="projects-intro">
+  <h2>Projects</h2>
+  <p>
+    This is a relatively new website, so it is currently a work in progress. I have not yet
+    added all my projects to this page— so more posts will be coming soon!
+  </p>
+</div>
 <!-- pages/projects.md -->
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
