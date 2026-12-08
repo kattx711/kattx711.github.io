@@ -8,8 +8,6 @@ nav_order: 3
 display_categories: [project]
 horizontal: false
 ---
-## Projects
-
 <div class="projects-intro">
   <h2>Projects</h2>
   <p>

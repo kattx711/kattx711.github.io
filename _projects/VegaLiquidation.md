@@ -3,7 +3,7 @@ layout: page
 title: Quantitative Research Internship 
 description: Vega Liquidation Risk Model
 img: "assets/img/clearStreet/clearstreetImg.png"
-importance: 2
+importance: 3
 category: project
 ---
 
