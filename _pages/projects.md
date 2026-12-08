@@ -9,7 +9,6 @@ display_categories: [project]
 horizontal: false
 ---
 <div class="projects-intro">
-  <h2>Projects</h2>
   <p>
     This is a relatively new website, so it is currently a work in progress. I have not yet
     added all my projects to this page— so more posts will be coming soon!
