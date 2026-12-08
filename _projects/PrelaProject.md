@@ -47,11 +47,13 @@ Where in this case, we just moved all the predicate checks to load time. But the
 With this much flexibility, this really expands what our space of query plans can look like! To get a sense for this, I prompted Claude to explore the Join Order Benchmark (JOB) dataset and see whether it could come up with more efficient plans for 51 "idiomatic" JOB queries. The table shows some comparison results between the idiomatic queries, the claude-optimised ones, and the nominal approach of just loading the full dataset and running the query,
 
 #### Comparisons for median query execution and loading times over 51 JOB queries
+
 | Comparison | Load | Exec | Cold end-to-end (load + exec) |
 | --- | ---: | ---: | ---: |
 | Idiomatic vs nominal | 2.5× | 10× | 2.6× |
 | Claude-optimised vs idiomatic | 1.85× | 3.6× | 1.9× |
 | Claude-optimised vs nominal | 3.75× | 26× | 3.9× |
+{: .table .table-sm .table-hover}
 
 which gives quite promising improvements, especially in terms of the in-memory execution time as expected!
 
