@@ -75,7 +75,7 @@ ninja.data = [{
           title: 'Prela',
           description: "Relational Programming Lab @ UCLA",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/Prela/";
+              window.location.href = "/projects/PrelaProject/";
             },},{id: "projects-quantitative-research-internship",
           title: 'Quantitative Research Internship',
           description: "Vega Liquidation Risk Model",
