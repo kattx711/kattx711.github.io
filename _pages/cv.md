@@ -6,7 +6,7 @@ nav: true
 nav_order: 3
 description: 
 ---
-My full CV is available [here](/assets/pdf/CVExtendedSep2026.pdf).
+My full CV is available [here](/assets/pdf/CVGradDec2026.pdf).
 
 
 
